@@ -127,6 +127,7 @@
     };
 
     environment.systemPackages = with pkgs; [
+			libimobiledevice
 		nuget
 		pinentry-curses
         pulseaudio
