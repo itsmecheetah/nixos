@@ -32,6 +32,8 @@
 
     services.flatpak.enable = true;
 
+		services.usbmuxd.enable = true;
+
 		services.avahi = {
 			enable = true;
 			nssmdns4 = true;
