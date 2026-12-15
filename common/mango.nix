@@ -15,6 +15,7 @@
 				"SUPER+SHIFT,q,restore_minimized"
 				"SUPER,q,minimized"
 				"SUPER,z,killclient"
+				"SUPER+SHIFT,z,killclient,force"
 				"SUPER,f,togglefloating"
 				"SUPER+SHIFT,f,toggle_all_floating"
 				"SUPER,e,togglemaximizescreen"
@@ -36,6 +37,10 @@
 				"SUPER,r,toggle_named_scratchpad,discord,none,discord"
 				#"SUPER+SHIFT,r,toggle_named_scratchpad,steam,none,steam"
 				''NONE,Print,spawn,grim -g "$(slurp)" temp.png''
+
+				# audio
+				"NONE,XF86AudioRaiseVolume,spawn,wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"
+				"NONE,XF86AudioLowerVolume,spawn,wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%-"
 
 				# tags
 				"SUPER,0,view,0"

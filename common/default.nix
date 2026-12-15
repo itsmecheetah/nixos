@@ -32,6 +32,11 @@
 
     services.flatpak.enable = true;
 
+		services.avahi = {
+			enable = true;
+			nssmdns4 = true;
+		};
+
     # Plasma
     # services.displayManager.sddm.enable = true;
     # services.desktopManager.plasma6.enable = true;
@@ -96,6 +101,8 @@
         enable = true;
         extraCompatPackages = [ pkgs.proton-ge-bin ];
     };
+
+		programs.zoom-us.enable = true;
 
     programs.gamescope.enable = true;
 
