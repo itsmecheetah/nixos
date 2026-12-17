@@ -127,6 +127,7 @@
     };
 
     environment.systemPackages = with pkgs; [
+			usbutils
 			libimobiledevice
 		nuget
 		pinentry-curses
